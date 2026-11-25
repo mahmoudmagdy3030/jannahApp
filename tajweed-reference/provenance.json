@@ -1,0 +1,12 @@
+{
+  "engine": "https://github.com/Quran-Lab/quran-g2p",
+  "commit": "7eeba1206146e0b4a81bbd12b59671042b1ba3f0",
+  "license": "NPL-1.2",
+  "tokensSha256": "66fe6eb81b15506270f9e3c6efb0724cda757cd54326f26ca4bcd6be4f3b2aa4",
+  "rulingsSha256": "4ab3e464adfa3ba99eea81d11ea7ae6c89875131ee9ed6c53aa6da3069474bc1",
+  "totals": {
+    "words": 77481,
+    "forms": 125809,
+    "bytes": 52820145
+  }
+}
